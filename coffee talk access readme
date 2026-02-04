@@ -1,0 +1,8 @@
+here is coffee talk access mod.
+1. install melon loader's latest version in your game folder, where coffee talk.exe is located.
+2. copy the .dll and paste it in the mods folder.
+3. make sure you have autoclip installed and  enabled if using nvda.
+launch the game and it should work.
+
+issues so far
+smartphone inaccessible, some dialog in lua/baily convo doesn't read, potential others.  
